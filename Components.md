@@ -22,7 +22,7 @@ myComponent = MyComponent.new
 DOM::Document.body << myComponent
 myComponent.greet
 ```
-As you see we create an instance of the component and **appended** it to the body then changed it's text with the `greet` method.
+As you see we created an instance of the component and **appended** it to the body then changed it's text with the `greet` method.
 
 ### Behaviors
 Behaviors helps us to define DSLs to our components. Basically they are modules that are included into a component. Two behaviors are included by default into the `Fron::Component`: [events]() and [components]().
