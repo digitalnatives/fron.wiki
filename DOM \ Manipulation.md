@@ -1,5 +1,5 @@
 The basic differences between the **native** and **ruby** version of DOM manipulation are:
-* For Element specific APIs see [[DOM \ Element|DOM-\-Element]]
+* For *element* specific APIs see [[DOM \ Element|DOM-\-Element]]
 * **insertBefore** is the same
 * **appendChild** became **>>** and **<<**, this way it is easier to read:
 
