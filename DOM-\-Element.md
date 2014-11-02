@@ -1,4 +1,6 @@
-The Element class has some simplifications as well as new APIs that differ from the native version:
+The **DOM::Element**[(documentation)](http://www.rubydoc.info/github/digitalnatives/fron/master/DOM/Element) class corresponds to the **Element** native object,which has some simplifications as well as new APIs that differ from the native version:
+* Has helper methods for position and size: **top**, **left**, **width**, etc..
+* **style** works the same
 * **querySelector** became **find** and **querySelectorAll** became **findAll**
   
   ```ruby
