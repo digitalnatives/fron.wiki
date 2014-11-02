@@ -13,9 +13,9 @@ class MyComponent < Fron::Component
 end
 ```
 
-Syntax: **on** "**event**", "**selector**" *(optional)*, "**method**"
+### Syntax
+on( "**event**", "**selector**" *(optional)*, "**method**" )
 * The first argument is always the event type.
 * The last argument is always the method to call.
-* The middle argument is the selector to match.
-
-It **selector** given it will [delegate](http://davidwalsh.name/event-delegate) the events.
+* The middle argument is the selector to match, if given it will [delegate](http://davidwalsh.name/event-delegate) the events.
+* If the method does not exists on the component an error will be **raised**.
