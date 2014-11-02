@@ -25,7 +25,7 @@ myComponent.greet
 As you see we created an instance of the component and **appended** it to the body then changed it's text with the `greet` method.
 
 ### Behaviors
-Behaviors helps us to define DSLs to our components. Basically they are modules that are included into a component. Two behaviors are included by default into the `Fron::Component`: [events]() and [components]().
+Behaviors helps us to define DSLs to our components. Basically they are modules that are included into a component. Two behaviors are included by default into the `Fron::Component`: [[events|Behaviors-\-Events]] and [[components|Behaviors-\-Components]].
 
 *( Implementation of this feature was changed in 0.2.0 see the change log )*
 
