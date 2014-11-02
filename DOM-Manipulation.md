@@ -1,4 +1,5 @@
 The basic differences between the **native** and **ruby** version of DOM manipulation are:
+* **insertBefore** is the same
 * **appendChild** became **>>** and **<<**, this way it is easier to read:
 
   ```ruby
@@ -16,6 +17,11 @@ The basic differences between the **native** and **ruby** version of DOM manipul
   
   # Or remove self
   div.remove!
+  ```
+* **textContent=** and **textContent** are simply **text=** and **text**
+
+  ```ruby
+  div.text = 'Test'
   ```
 
 #### Instance Retaining
