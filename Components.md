@@ -19,7 +19,7 @@ This defines a custom component, when instantited will create an html element wi
 And using it is even more simple:
 ```ruby
 myComponent = MyComponent.new
-DOM::Document.body << myComponent
+myComponent >> DOM::Document.body
 myComponent.greet
 ```
 As you see we created an instance of the component and **appended** it to the body then changed it's text with the `greet` method.
