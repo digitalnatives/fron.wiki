@@ -1,4 +1,3 @@
-#### DOM Manipulation
 The basic differences between the **native** and **ruby** version of DOM manipulation are:
 * **appendChild** became **>>** and **<<**, this way it is easier to read:
 
