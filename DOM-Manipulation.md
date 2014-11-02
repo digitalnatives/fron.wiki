@@ -1,0 +1,41 @@
+#### DOM Manipulation
+The basic differences between the **native** and **ruby** version of DOM manipulation are:
+* **appendChild** became **>>** and **<<**, this way it is easier to read:
+
+  ```ruby
+  # Insert a new div into the body
+  DOM::Element.new('div') >> DOM::Document.body
+
+  # Or the other way around (is the same)
+  DOM::Document.body << DOM::Element.new('div')
+  ```
+* **removeChild** is simply **remove**, and **remove** became **remove!**
+
+  ```ruby
+  # Remove an element
+  DOM::Document.body.remove div
+  
+  # Or remove self
+  div.remove!
+  ```
+
+#### Instance Retaining
+When an **NODE** is created then the **instance** is saved into their native counterpart, which means when we query or try to create a new **instance** we get back the **original one**:
+```ruby
+class MyComponent < Fron::Component
+  tag 'test'
+end
+test = MyComponent.new
+test >> DOM::Document.body
+
+puts test # #<MyComponent:0001>
+puts DOM::Document.body.find('test') # #<MyComponent:0001>
+```
+This is event more useful when dealing with events:
+```ruby
+...
+
+DOM::Document.body.delegate :click, 'test' do |event|
+  puts event.target # #<MyComponent:0001>
+end
+```
