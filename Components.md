@@ -60,7 +60,7 @@ end
 As you can see the behavior that was defined before is still available and propagated to the subclass. 
 
 ### Composition
-Components can be **composed** together with the [components]() behavior:
+Components can be **composed** together with the [[components|Behaviors \ Components]] behavior:
 ```ruby
 class Button < Fron::Component
   tag 'button Click Me!'
