@@ -1,4 +1,4 @@
-The **events behavior** gives you the ability to map **][DOM | Events]]** to **instance methods** with the **on** DSL:
+The **events behavior** gives you the ability to map **[[DOM \ Events]]** to **instance methods** with the **on** DSL:
 ```ruby
 class MyComponent < Fron::Component
   component :text, :span
