@@ -26,23 +26,3 @@ The basic differences between the **native** and **ruby** version of DOM manipul
   div.text = 'Test'
   ```
 
-#### Instance Retaining
-When an **NODE** is created then the **instance** is saved into their native counterpart, which means when we query or try to create a new **instance** we get back the **original one**:
-```ruby
-class MyComponent < Fron::Component
-  tag 'test'
-end
-test = MyComponent.new
-test >> DOM::Document.body
-
-puts test # #<MyComponent:0001>
-puts DOM::Document.body.find('test') # #<MyComponent:0001>
-```
-This is event more useful when dealing with events:
-```ruby
-...
-
-DOM::Document.body.delegate :click, 'test' do |event|
-  puts event.target # #<MyComponent:0001>
-end
-```
