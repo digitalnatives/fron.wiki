@@ -5,3 +5,8 @@ Currently the following APIs are available:
 * **body** - Returns the body element.
 * **head** - Returns the head element.
 * **title** - Gets and Sets the documents title
+
+```ruby
+# Set the title of the document
+DOM::Document.title = 'Test'
+```
