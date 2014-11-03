@@ -11,7 +11,7 @@ The **DOM::Element** [(documentation)](http://www.rubydoc.info/github/digitalnat
   div.findAll('span') # #<DOM::NodeList:0001>
   ```
 * **classList** methods are separated into **addClass, removeClass, hasClass**
-* Attribute access is handled by **[]**, removal is with **removeAttribute** and checking with **attribute?**
+* Attribute access is handled by **[ ]**, removal is with **removeAttribute** and checking with **attribute?**
   
   ```ruby
   # Set attribute data-test
