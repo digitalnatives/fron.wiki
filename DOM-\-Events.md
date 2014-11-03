@@ -1,7 +1,7 @@
 Dealing with events in Fron is a little different, because we are using wrapping here too:
 * **addEventListener** is just **on** if you want to attach it with *capture* use the banged version **on!**
 * since we are wrapping listeners the **removeEventListener** (it became only **off**) works a differently:
-  * If no arguments are passed it will remove **all event listeners*
+  * If no arguments are passed it will remove **all event listeners**
   * If only one argument are passed it will remove **all event listeners with that type**
   * If two arguments are passed it will remove only that listener
 * **delegate** will delegate events only that matches the given selector
