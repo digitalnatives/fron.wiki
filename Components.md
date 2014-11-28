@@ -76,8 +76,8 @@ class MyGreeter < MyComponent
 
   def greet
     # The defined components are available as instance variables
-    @span.text = 'Hello There!'
-    @span.style.border = '1px solid #000'
+    @text.text = 'Hello There!'
+    @text.style.border = '1px solid #000'
   end
 end
 ```
