@@ -9,7 +9,7 @@ Dealing with events in Fron is a little different, because we are using wrapping
 
 Examples:
 ```ruby
-div = DOM::Element.create 'div'
+div = DOM::Element.new 'div'
 
 # Save the listener
 listener = div.on :click do
